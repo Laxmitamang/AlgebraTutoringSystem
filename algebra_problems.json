@@ -1,0 +1,40 @@
+{
+  "topics": {
+    "Linear Equations": [
+      {
+        "problem": "Solve for x: 2x + 5 = 13",
+        "answer": "4",
+        "hint": "Subtract 5 from both sides first"
+      },
+      {
+        "problem": "Solve for x: 3x - 7 = 8",
+        "answer": "5",
+        "hint": "Add 7 to both sides first"
+      },
+      {
+        "problem": "Solve for x: 4x + 3 = 19",
+        "answer": "4",
+        "hint": "Subtract 3 from both sides first"
+      }
+    ],
+    "Quadratic Equations": [
+      {
+        "problem": "Solve for x: x² - 5x + 6 = 0",
+        "answer": "2,3",
+        "hint": "Factor the quadratic equation"
+      },
+      {
+        "problem": "Solve for x: x² - 9 = 0",
+        "answer": "3,-3",
+        "hint": "This is a difference of squares"
+      }
+    ],
+    "Systems of Equations": [
+      {
+        "problem": "Solve the system: y = 2x + 1 and y = 3x - 2",
+        "answer": "x=3,y=7",
+        "hint": "Set the equations equal to each other"
+      }
+    ]
+  }
+}

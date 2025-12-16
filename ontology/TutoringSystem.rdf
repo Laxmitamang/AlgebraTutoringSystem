@@ -1,0 +1,585 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2/"
+     xml:base="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-2="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasDifficulty -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasDifficulty">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#DifficultyLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasLearningObjective -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasLearningObjective">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningObjective"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasPracticeProblem -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasPracticeProblem">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasPrerequisite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasProblemType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasProblemType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ProblemType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasProficiency -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasProficiency">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#StudentProficiency"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasTopic -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasTopic">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#isProficientIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#isProficientIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#StudentProficiency"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#requiresTopic -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#requiresTopic">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningObjective"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#usesStrategy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#usesStrategy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTutoringSystem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#commonError -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#commonError">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#correctAnswer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#correctAnswer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#difficultyLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#difficultyLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#exampleExplanation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#exampleExplanation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Example"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasHint -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#hasHint">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#learningStyle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#learningStyle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#objectiveDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#objectiveDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningObjective"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#proficiencyScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#proficiencyScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#StudentProficiency"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#questionText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#questionText">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#studentID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#studentID">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#topicDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#topicDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#topicName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#topicName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTutoringSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTutoringSystem"/>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AssessmentComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AssessmentComponent"/>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#DifficultyLevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#DifficultyLevel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AssessmentComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#EquationsTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#EquationsTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Example -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Example">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ExplanationStyle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ExplanationStyle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Feedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Feedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#FoundationTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#FoundationTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningStyle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#LearningStyle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#MasteryLevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#MasteryLevel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PEMDASTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PEMDASTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#KnowledgeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ProblemSelectionStrategy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ProblemSelectionStrategy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ProblemType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ProblemType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AssessmentComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ResponseType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#ResponseType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AssessmentComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#StudentProficiency -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#StudentProficiency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#TutoringStrategy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesTopic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesTopic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#AlgebraTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#BasicEquations -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#BasicEquations">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#EquationsTopic"/>
+        <untitled-ontology-2:hasPrerequisite rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingExpressions"/>
+        <untitled-ontology-2:topicDescription>Solving one-step and two-step equations using inverse operations</untitled-ontology-2:topicDescription>
+        <untitled-ontology-2:topicName>Basic Equations</untitled-ontology-2:topicName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#OrderOfOperations -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#OrderOfOperations">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PEMDASTopic"/>
+        <untitled-ontology-2:hasPrerequisite rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesAndExpressions"/>
+        <untitled-ontology-2:topicDescription>Learning PEMDAS rules: Parentheses, Exponents, Multiplication/Division, Addition/Subtraction</untitled-ontology-2:topicDescription>
+        <untitled-ontology-2:topicName>Order of Operations (PEMDAS)</untitled-ontology-2:topicName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Equations_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Equations_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#BasicEquations"/>
+        <untitled-ontology-2:commonError>Adding 7 to both sides: x + 7 + 7 = 15 + 7 (wrong!)</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>&quot;8&quot;</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>Use inverse operations: subtract 7 from both sides</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Solve for x: x + 7 = 15</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Equations_2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Equations_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#BasicEquations"/>
+        <untitled-ontology-2:commonError>Dividing before adding: 3x - 5/3 = 16/3 (wrong!)</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>&quot;7&quot;</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>intermediate</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>First add 5 to both sides, then divide by 3</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Solve for x: 3x - 5 = 16</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_PEMDAS_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_PEMDAS_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#OrderOfOperations"/>
+        <untitled-ontology-2:commonError>Adding first: (6 + 4) × 3 = 30 (wrong!)</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>&quot;18&quot;</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>Remember PEMDAS: Multiplication before addition</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Calculate: 6 + 4 × 3</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_PEMDAS_2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_PEMDAS_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#OrderOfOperations"/>
+        <untitled-ontology-2:commonError>Forgetting parentheses: 8 - 2 × 5 + 3 = 1 (wrong!)</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>&quot;33&quot;</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>Start with parentheses, then multiplication, then addition</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Calculate: (8 - 2) × 5 + 3</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Simplifying_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Simplifying_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingExpressions"/>
+        <untitled-ontology-2:commonError>Treating x as 0 and getting 3 + 2 - 1 = 4</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>4x</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>Combine like terms: 3x + 2x = 5x, then 5x - x = 4x</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Simplify: 3x + 2x - x</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Simplifying_2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Simplifying_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:commonError>Forgetting to distribute: 2(3x + 4) - x = 6x + 4 - x = 5x + 4 (wrong!)</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>5x + 8</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>intermediate</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>First distribute: 2 × 3x = 6x and 2 × 4 = 8, then combine like terms</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Simplify: 2(3x + 4) - x</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Variables_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Variables_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesAndExpressions"/>
+        <untitled-ontology-2:correctAnswer>&quot;13&quot;</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>Remember to multiply first, then add</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>If x = 5, what is 2x + 3?</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Variables_2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#Problem_Variables_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#PracticeProblem"/>
+        <untitled-ontology-2:hasTopic rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesAndExpressions"/>
+        <untitled-ontology-2:commonError>Writing &apos;5x&apos; instead of &apos;x + 5&apos;</untitled-ontology-2:commonError>
+        <untitled-ontology-2:correctAnswer>x + 5</untitled-ontology-2:correctAnswer>
+        <untitled-ontology-2:difficultyLevel>beginner</untitled-ontology-2:difficultyLevel>
+        <untitled-ontology-2:hasHint>&apos;More than&apos; usually means addition</untitled-ontology-2:hasHint>
+        <untitled-ontology-2:questionText>Write an algebraic expression for &apos;5 more than x&apos;</untitled-ontology-2:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingExpressions -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingExpressions">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#SimplifyingTopic"/>
+        <untitled-ontology-2:hasPrerequisite rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#OrderOfOperations"/>
+        <untitled-ontology-2:topicDescription>ombining like terms and using distributive property to simplify algebraic expressions</untitled-ontology-2:topicDescription>
+        <untitled-ontology-2:topicName>Simplifying Expressions</untitled-ontology-2:topicName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesAndExpressions -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesAndExpressions">
+        <rdf:type rdf:resource="http://www.semanticweb.org/laxmi/ontologies/2025/10/untitled-ontology-2#VariablesTopic"/>
+        <untitled-ontology-2:topicDescription>Understanding variables as unknown numbers and writing expressions</untitled-ontology-2:topicDescription>
+        <untitled-ontology-2:topicName>Variables and Expressions</untitled-ontology-2:topicName>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
